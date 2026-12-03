@@ -115,6 +115,8 @@ class CompanyBusinessUnitGuiDependencyProvider extends AbstractBundleDependencyP
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\CompanyBusinessUnitGuiExtension\Communication\Plugin\CompanyBusinessUnitFormExpanderPluginInterface>
      */
     protected function getCompanyBusinessUnitFormExpanderPlugins(): array
@@ -123,6 +125,8 @@ class CompanyBusinessUnitGuiDependencyProvider extends AbstractBundleDependencyP
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\CompanyBusinessUnitGuiExtension\Communication\Plugin\CompanyBusinessUnitFormExpanderPluginInterface>
      */
     protected function getCompanyBusinessUnitEditFormExpanderPlugins(): array
