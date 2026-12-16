@@ -22,7 +22,8 @@
         "spryker/customer": "*",
         "spryker/propel": "*",
         "spryker/store": "*",
-        "spryker/testify": "*"
+        "spryker/testify": "*",
+        "spryker/util-sanitize-xss": "*"
     },
     "autoload": {
         "psr-4": {

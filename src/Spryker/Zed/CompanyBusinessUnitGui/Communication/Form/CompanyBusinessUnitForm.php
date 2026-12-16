@@ -160,6 +160,7 @@ class CompanyBusinessUnitForm extends AbstractType
     {
         $builder->add(static::FIELD_NAME, TextType::class, [
             'label' => 'Name',
+            'sanitize_xss' => true,
             'constraints' => $this->getTextFieldConstraints(),
         ]);
 
